@@ -49,3 +49,11 @@
             argument1 = ?
         }
     ```
+
+- State file Related commands
+    ```
+        terraform state list
+        terraform state pull
+        terraform state show <resourceId>
+        terraform destroy -target <resourceId>
+    ```
