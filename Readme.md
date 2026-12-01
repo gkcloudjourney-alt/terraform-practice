@@ -30,3 +30,12 @@
         terraform destroy
         terraform destroy --auto-approve
     ```
+
+- Terraform Resource Creation Syntax
+    ```
+        resource <Type-of-Resource> <Name-of-Resource> {
+            name = ?
+            location = ?
+            argument1 = ?
+        }
+    ```

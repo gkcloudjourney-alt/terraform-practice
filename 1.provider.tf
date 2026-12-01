@@ -13,10 +13,18 @@ terraform {
       version = "6.74.0"
     }
   }
+
+   backend "azurerm" {
+    resource_group_name  = "COMMON-RG"
+    storage_account_name = "azb61datagk"
+    container_name       = "terraform-state-file"
+    key                  = "prod.tfstate"
+    #use_azuread_auth     = true
+  }
 }
 
 provider "azurerm" {
-  # Configuration options
+  features {}  
 }
 
 provider "google" {
