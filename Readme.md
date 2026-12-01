@@ -31,6 +31,16 @@
         terraform destroy --auto-approve
     ```
 
+- What happens when we do Terraform apply
+    ```
+        Locking the state.
+        Refreshing and checking state
+        Generating a plan and asking for approval
+        Building a dependency graph.
+        Calling provider APIs.
+        Updating and unlocking the state
+    ```
+
 - Terraform Resource Creation Syntax
     ```
         resource <Type-of-Resource> <Name-of-Resource> {
