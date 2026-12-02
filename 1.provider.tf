@@ -14,7 +14,7 @@ terraform {
     }
   }
 
-   backend "azurerm" {
+  backend "azurerm" {
     resource_group_name  = "COMMON-RG"
     storage_account_name = "azb61datagk"
     container_name       = "terraform-state-file"
@@ -24,7 +24,7 @@ terraform {
 }
 
 provider "azurerm" {
-  features {}  
+  features {}
 }
 
 provider "google" {

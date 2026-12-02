@@ -57,3 +57,17 @@
         terraform state show <resourceId>
         terraform destroy -target <resourceId>
     ```
+
+## Class-2
+    - Declaring variables and Terraform Variables (tfvars)
+    - Terraform Functions
+        - Count for Indexing
+        - Element (list, index)
+    - terraform resource name change with move command
+      terraform state list
+      terraform state mv <old_resource_name> <new_resource_name>
+      eg: terraform state mv azurerm_subnet.webservers[0] azurerm_subnet.vnet_subnets[0]
+    - using TFVars for multi-env deployment. Not Tested Workspaces.
+    - Dependencies - Implicit and Explicit
+    - Using Data Sources for Accessing Existing Resources
+    - Terraform Taint & UnTaint

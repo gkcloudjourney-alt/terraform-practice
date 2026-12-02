@@ -1,0 +1,9 @@
+rg_name = "gk-rg-1"
+rg_location = "eastus"
+env = "Prod"
+batch = 61
+owner = "Ragini"
+vnet1_address_space = ["10.61.0.0/16"]
+vnet1_dns_servers = ["8.8.8.8", "8.8.4.4"]
+vnet1_subnet_names = ["appservers", "dbservers", "webservers", "apimservers"]
+vnet1_subnet_cidrs = ["10.61.1.0/24", "10.61.2.0/24", "10.61.3.0/24", "10.61.4.0/24"]
