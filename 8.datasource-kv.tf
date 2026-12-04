@@ -8,3 +8,14 @@ resource "azurerm_key_vault_secret" "tf_gen_password" {
   value        = random_password.password.result
   key_vault_id = data.azurerm_key_vault.gk_keyvault.id
 }
+
+data "azurerm_key_vault_secret" "cosmos_conn_string" {
+  name         = "cosmos-conn-string"
+  key_vault_id = data.azurerm_key_vault.gk_keyvault.id
+}
+
+output "secret_value" {
+  value     = data.azurerm_key_vault_secret.cosmos_conn_string.value
+  sensitive = true
+}
+
