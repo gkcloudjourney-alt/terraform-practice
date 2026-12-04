@@ -71,3 +71,18 @@
     - Dependencies - Implicit and Explicit
     - Using Data Sources for Accessing Existing Resources
     - Terraform Taint & UnTaint
+
+## Class-3
+    - How statelock works with multiple users
+    - Terraform lifecycle
+        - Prevent Destroy
+        - Create Before Destroy
+        - Ignore Changes
+    - Terraform Outputs
+    - Terraform Locals
+    - Terraform Functions Part-2
+        - Distinct
+        - ToSet
+    - Terraform State Commands
+        - Terraform State List
+    - Terraform Destroy - Target <Resource-Id>
